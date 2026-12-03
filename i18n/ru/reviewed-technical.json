@@ -1694,7 +1694,9 @@
       "ru": "ISO language code identifier",
       "text": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "toggle": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
-      "uk": "ISO language code identifier"
+      "uk": "ISO language code identifier",
+      "newline": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "space": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     },
     "tele/tele_settings_io_box.cpp": {
       "setting": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
@@ -1829,6 +1831,21 @@
     },
     "tele/tele_money_incoming.cpp": {
       "/tele_money_incoming": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+    },
+    "core/application.cpp": {
+      ":/tele/fonts/": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+    },
+    "tele/tele_export_forum.cpp": {
+      "CON": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "PRN": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "AUX": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "NUL": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "topics/": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "Topic %1": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+    },
+    "tele/tele_merge_messages.cpp": {
+      "newline": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "space": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     }
   }
 }

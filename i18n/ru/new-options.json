@@ -42,6 +42,16 @@
         "translation": "Последовательное упоминание пользователей"
       }
     },
+    "kOptionClassicOpenSans": {
+      "desc": {
+        "source": "The interface font as it was before Telegram 7.4.6.",
+        "translation": "Шрифт интерфейса, каким он был до Telegram 7.4.6."
+      },
+      "name": {
+        "source": "Classic Open Sans",
+        "translation": "Классический Open Sans"
+      }
+    },
     "kOptionClassicUpdateButton": {
       "desc": {
         "source": "Use the full gradient background in dark themes.",
@@ -76,6 +86,16 @@
       "name": {
         "source": "Copy file path",
         "translation": "Копировать путь к файлу"
+      }
+    },
+    "kOptionCycleCodeFormatting": {
+      "desc": {
+        "source": "Ctrl+Shift+M on whole lines goes from monospace to a code block, then back to plain text.",
+        "translation": "Ctrl+Shift+M на целых строках переключает моноширинный текст, блок кода и обычный текст."
+      },
+      "name": {
+        "source": "Cycle code formatting",
+        "translation": "Переключение формата кода"
       }
     },
     "kOptionDeletedOutOfLists": {
@@ -280,6 +300,38 @@
       "name": {
         "source": "Show when photos and files were uploaded",
         "translation": "Показывать дату загрузки медиа"
+      }
+    },
+    "kOptionMergeCustomSeparator": {
+      "name": {
+        "source": "Custom separator",
+        "translation": "Свой разделитель"
+      }
+    },
+    "kOptionMergeMessages": {
+      "desc": {
+        "source": "A new message is added to your last one by editing it, so it doesn't notify.",
+        "translation": "Новое сообщение дописывается к вашему последнему через редактирование, поэтому оно не отправляет уведомление."
+      },
+      "name": {
+        "source": "Merge consecutive messages",
+        "translation": "Объединять сообщения подряд"
+      }
+    },
+    "kOptionMergeSeparator": {
+      "name": {
+        "source": "Separator",
+        "translation": "Разделитель"
+      }
+    },
+    "kOptionMergeWindow": {
+      "desc": {
+        "source": "Counted from the last added part.",
+        "translation": "Отсчитывается от последней добавленной части."
+      },
+      "name": {
+        "source": "Merge within",
+        "translation": "Объединять в течение"
       }
     },
     "kOptionMoneyCardDesigns": {

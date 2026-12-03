@@ -436,6 +436,16 @@
     "Stop bots": "Остановить ботов",
     "More actions": "Другие действия",
     "Stop %1 bot?": "Остановить %1 бота?",
-    "Stop %1 bots?": "Остановить %1 ботов?"
+    "Stop %1 bots?": "Остановить %1 ботов?",
+    "invalid syntax": "неверный синтаксис",
+    "Limit total media size": "Ограничить общий размер медиа",
+    "Total limit: %1": "Общий лимит: %1",
+    "Apply media settings to stories": "Применять настройки медиа к историям",
+    "%1 (before topics)": "%1 (до тем)",
+    "Send as new message": "Отправить новым сообщением",
+    "Custom separator": "Свой разделитель",
+    "New line": "Новая строка",
+    "Space": "Пробел",
+    "Blank line": "Пустая строка"
   }
 }

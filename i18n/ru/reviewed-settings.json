@@ -847,7 +847,22 @@
       "date": "дата",
       "rich": "форматирование",
       "screenshots": "скриншоты",
-      "on-chain": "ончейн"
+      "on-chain": "ончейн",
+      "delimiter": "разделитель",
+      "new line": "новая строка",
+      "space": "пробел",
+      "ctrl+shift+m": "Ctrl+Shift+M",
+      "combine": "объединять",
+      "join": "склеивать",
+      "append": "дописывать",
+      "30 seconds": "30 секунд",
+      "1 minute": "1 минута",
+      "2 minutes": "2 минуты",
+      "5 minutes": "5 минут",
+      "10 minutes": "10 минут",
+      "minutes": "минуты",
+      "open sans": "open sans",
+      "letters": "буквы"
     },
     "tele/tele_gift_studio.cpp": {
       "text": "Текст"
