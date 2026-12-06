@@ -17,10 +17,10 @@ Subject: [PATCH] feat: classic text padding in bubbles
  create mode 100644 Telegram/SourceFiles/tele/tele_bubble_padding.h
 
 diff --git a/Telegram/CMakeLists.txt b/Telegram/CMakeLists.txt
-index 34bf2b55f0193f109663a244f5214fa0f10e4a26..472a54ee0e34926951d3a32d3b6862113d4e397e 100644
+index b76e27a9f8a46cf4424392714725d60e5719806d..acf79d00928c193c3aea3813e1d490d6322cf9a9 100644
 --- a/Telegram/CMakeLists.txt
 +++ b/Telegram/CMakeLists.txt
-@@ -2803,6 +2803,8 @@ PRIVATE
+@@ -2929,6 +2929,8 @@ PRIVATE
      tele/tele_build.h
      tele/tele_bubble_badges.cpp
      tele/tele_bubble_badges.h
@@ -30,10 +30,10 @@ index 34bf2b55f0193f109663a244f5214fa0f10e4a26..472a54ee0e34926951d3a32d3b686211
      tele/tele_button_payload.h
      tele/tele_calcmula.cpp
 diff --git a/Telegram/SourceFiles/core/application.cpp b/Telegram/SourceFiles/core/application.cpp
-index f26fbd94624eaa00c88d049700a91db0d43cdde2..67323ede73111045269f5d9ac4cae2795f75f94b 100644
+index 249b561fef06ea456f4c7137177d2604d13c75d0..19fed074ce6c8e25f840f8389a71e9fdfa14cbb6 100644
 --- a/Telegram/SourceFiles/core/application.cpp
 +++ b/Telegram/SourceFiles/core/application.cpp
-@@ -114,6 +114,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+@@ -118,6 +118,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
  #include "tele/tele_list_keys.h"
  #include "tele/tele_mtp_console.h"
  #include "tele/tele_counters.h"
@@ -41,7 +41,7 @@ index f26fbd94624eaa00c88d049700a91db0d43cdde2..67323ede73111045269f5d9ac4cae279
  #include "tele/tele_freeze_watchdog.h"
  #include "tele/tele_start_menu.h"
  
-@@ -356,6 +357,7 @@ void Application::run() {
+@@ -364,6 +365,7 @@ void Application::run() {
  	QCoreApplication::instance()->installTranslator(_translator.get());
  
  	style::StartManager(cScale());

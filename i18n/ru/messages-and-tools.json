@@ -446,6 +446,14 @@
     "Custom separator": "Свой разделитель",
     "New line": "Новая строка",
     "Space": "Пробел",
-    "Blank line": "Пустая строка"
+    "Blank line": "Пустая строка",
+    "Built-in": "Встроенный",
+    "Choose from tele's icons...": "Выбрать из значков tele...",
+    "Round": "Круглый",
+    "Squircle": "Скруглённый квадрат",
+    "Liquid glass": "Жидкое стекло",
+    "Different icon for the dark theme": "Другой значок для тёмной темы",
+    "Light theme": "Светлая тема",
+    "Dark theme": "Тёмная тема"
   }
 }

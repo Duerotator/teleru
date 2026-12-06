@@ -10,7 +10,7 @@ Subject: [PATCH] fix: stalled media downloads fall back to the regular
  2 files changed, 21 insertions(+), 1 deletion(-)
 
 diff --git a/Telegram/SourceFiles/mtproto/session_private.cpp b/Telegram/SourceFiles/mtproto/session_private.cpp
-index e8b277afd872059ce40e87df9c0ce88767291a48..79c0fc24933986c409751214f7d55349cdbe2ac5 100644
+index 152c936541c06432abd795099f6fa19062b55b3d..df6f0a1083b62371fea94dfa50808422c6fb976b 100644
 --- a/Telegram/SourceFiles/mtproto/session_private.cpp
 +++ b/Telegram/SourceFiles/mtproto/session_private.cpp
 @@ -34,6 +34,7 @@ constexpr auto kIntSize = static_cast<int>(sizeof(mtpPrime));
@@ -21,7 +21,7 @@ index e8b277afd872059ce40e87df9c0ce88767291a48..79c0fc24933986c409751214f7d55349
  constexpr auto kMinReceiveTimeout = crl::time(4000);
  constexpr auto kMaxReceiveTimeout = crl::time(64000);
  constexpr auto kMarkConnectionOldTimeout = crl::time(192000);
-@@ -438,7 +439,11 @@ uint32 SessionPrivate::nextRequestSeqNumber(bool needAck) {
+@@ -468,7 +469,11 @@ uint32 SessionPrivate::nextRequestSeqNumber(bool needAck) {
  }
  
  bool SessionPrivate::realDcTypeChanged() {
@@ -34,7 +34,7 @@ index e8b277afd872059ce40e87df9c0ce88767291a48..79c0fc24933986c409751214f7d55349
  	if (_realDcType == now) {
  		return false;
  	}
-@@ -1249,6 +1254,17 @@ void SessionPrivate::waitConnectedFailed() {
+@@ -1296,6 +1301,17 @@ void SessionPrivate::waitConnectedFailed() {
  	}
  
  	connectingTimedOut();
@@ -52,7 +52,7 @@ index e8b277afd872059ce40e87df9c0ce88767291a48..79c0fc24933986c409751214f7d55349
  
  	DEBUG_LOG(("MTP Info: immediate restart!"));
  	InvokeQueued(this, [=] { connectToServer(); });
-@@ -2378,6 +2394,9 @@ void SessionPrivate::onConnected(
+@@ -2475,6 +2491,9 @@ void SessionPrivate::onConnected(
  		return restart();
  	}
  
@@ -63,10 +63,10 @@ index e8b277afd872059ce40e87df9c0ce88767291a48..79c0fc24933986c409751214f7d55349
  	_waitForConnectedTimer.cancel();
  
 diff --git a/Telegram/SourceFiles/mtproto/session_private.h b/Telegram/SourceFiles/mtproto/session_private.h
-index 70bfcecc4575e0761b7de88939d18aff50dd3f11..fa377e8be236638d18fe31e9b6f32f2d71329ef9 100644
+index 7be8efe3d3c0f4227d5a60e1aeb39c5230825b9a..8e690fbf2f626074a67d0af8ef914b378eff41f2 100644
 --- a/Telegram/SourceFiles/mtproto/session_private.h
 +++ b/Telegram/SourceFiles/mtproto/session_private.h
-@@ -187,6 +187,7 @@ private:
+@@ -194,6 +194,7 @@ private:
  	const ShiftedDcId _shiftedDcId = 0;
  	DcType _realDcType = DcType();
  	DcType _currentDcType = DcType();

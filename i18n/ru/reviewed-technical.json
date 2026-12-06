@@ -346,7 +346,9 @@
       "onchain_stargift_offers_enabled": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     },
     "platform/linux/specific_linux.cpp": {
-      "dev.starkow.tele._%1": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+      "dev.starkow.tele._%1": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "/icons/hicolor/256x256/apps/": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      ".png": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     },
     "settings/settings_tele.cpp": {
       "-never": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
@@ -1288,7 +1290,8 @@
       "download/": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "tag/": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "test:": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
-      "v%1-tele.%2": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+      "v%1-tele.%2": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "v%1.%2.%3-tele.%4": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     },
     "tele/tele_changelog_history.cpp": {
       "category": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
@@ -1846,6 +1849,19 @@
     "tele/tele_merge_messages.cpp": {
       "newline": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "space": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+    },
+    "tele/tele_app_icon_box.cpp": {
+      "squircle": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "-glass": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "squircle-glass": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "round-glass": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+    },
+    "tele/tele_app_icons.cpp": {
+      ":/tele/icons/%1/%2.webp": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "squircle": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "squircle-glass": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "v1": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "v2": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     }
   }
 }

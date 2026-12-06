@@ -862,7 +862,8 @@
       "10 minutes": "10 минут",
       "minutes": "минуты",
       "open sans": "open sans",
-      "letters": "буквы"
+      "letters": "буквы",
+      "posts": "посты"
     },
     "tele/tele_gift_studio.cpp": {
       "text": "Текст"

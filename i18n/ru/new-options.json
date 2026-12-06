@@ -286,10 +286,22 @@
         "translation": "Платежи ботам"
       }
     },
+    "kOptionLocalPasswordGrams": {
+      "name": {
+        "source": "Sending Grams",
+        "translation": "Отправка Gram"
+      }
+    },
     "kOptionLocalPasswordPaidMessages": {
       "name": {
         "source": "Paid messages and suggested posts",
         "translation": "Платные сообщения и предложенные публикации"
+      }
+    },
+    "kOptionLocalPasswordStaking": {
+      "name": {
+        "source": "Staking Grams",
+        "translation": "Стейкинг Gram"
       }
     },
     "kOptionMediaUploadDate": {
@@ -380,6 +392,12 @@
       "name": {
         "source": "Turn off Money",
         "translation": "Отключить раздел «Кошелёк»"
+      }
+    },
+    "kOptionNoNews": {
+      "name": {
+        "source": "Turn off News",
+        "translation": "Отключить новости"
       }
     },
     "kOptionNoTextSendingAnimation": {
