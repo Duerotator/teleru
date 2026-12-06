@@ -6,6 +6,12 @@
         "translation": "Закрывать скобки и блоки кода"
       }
     },
+    "kOptionAvatarShape": {
+      "name": {
+        "source": "Avatar shape",
+        "translation": "Форма аватаров"
+      }
+    },
     "kOptionBigExport": {
       "desc": {
         "source": "10000 messages per HTML file instead of 1000, files downloaded in 1 MB parts.",
@@ -192,6 +198,12 @@
       "name": {
         "source": "Hide gift offers",
         "translation": "Скрывать предложения за подарки"
+      }
+    },
+    "kOptionHideSponsored": {
+      "desc": {
+        "source": "Also ads in channel videos, News and sponsored search results.",
+        "translation": "Также скрывает рекламу в видео на каналах, в Новостях и рекламные результаты поиска."
       }
     },
     "kOptionHtmlBubbles": {
@@ -398,6 +410,16 @@
       "name": {
         "source": "Turn off News",
         "translation": "Отключить новости"
+      }
+    },
+    "kOptionNoReadMetrics": {
+      "desc": {
+        "source": "Telegram records how long you look at each channel post, forwarded ones included.",
+        "translation": "Telegram записывает, сколько времени вы смотрите на каждый пост канала, включая пересланные."
+      },
+      "name": {
+        "source": "Don't send post reading statistics",
+        "translation": "Не отправлять статистику чтения постов"
       }
     },
     "kOptionNoTextSendingAnimation": {
@@ -614,6 +636,12 @@
         "translation": "Видеосообщения"
       }
     },
+    "kOptionRoundedWindowCorners": {
+      "name": {
+        "source": "Rounded window corners β",
+        "translation": "Скруглённые углы окна β"
+      }
+    },
     "kOptionScrollStats": {
       "desc": {
         "source": "Writes one line per smooth wheel glide to log.txt.",
@@ -652,6 +680,12 @@
       "name": {
         "source": "Secret chats β",
         "translation": "Секретные чаты β"
+      }
+    },
+    "kOptionSelectChats": {
+      "desc": {
+        "source": "Alt+click selects chats instead of previewing them.",
+        "translation": "Alt+клик выделяет чаты, а не открывает их предпросмотр."
       }
     },
     "kOptionSelectMany": {
@@ -742,6 +776,12 @@
       "name": {
         "source": "Thinner brush in the photo editor",
         "translation": "Более тонкая кисть в фоторедакторе"
+      }
+    },
+    "kOptionTrayIcon": {
+      "desc": {
+        "source": "Picking an icon turns off the monochrome tray icon.",
+        "translation": "Выбор значка отключает монохромный значок в трее."
       }
     },
     "kOptionTrustedAppLinks": {

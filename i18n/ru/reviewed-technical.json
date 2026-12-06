@@ -510,7 +510,8 @@
       "took too long and was stopped": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "top-level await never finished": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "unhandled promise rejection: ": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
-      "use ": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+      "use ": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "imports\" field in a package.json": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     },
     "tele/scripting/tele_script_extensions.cpp": {
       ":/tele/scripting/chatui.js": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
@@ -531,7 +532,9 @@
       ":/tele/scripting/web.js": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       ":/tele/scripting/websocket.js": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       ":/tele/scripting/webview.js": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
-      ":/tele/scripting/worker.js": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+      ":/tele/scripting/worker.js": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      ":/tele/scripting/ai.js": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      ":/tele/scripting/money.js": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     },
     "tele/scripting/tele_script_fs.cpp": {
       " already exists": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
@@ -585,7 +588,16 @@
       "tg.fs.root": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "tg.fs.stat": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "tg.fs.writeBytes": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
-      "tg.fs.writeText": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+      "tg.fs.writeText": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      " is in the scripts folder": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      " contains the scripts folder": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      " is in tele's install folder": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      " contains tele's install folder": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      " is another Telegram app's data": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      " is a network path, only a grant that names its share covers it": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      ".lnk": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      ".scf": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      ".url": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     },
     "tele/scripting/tele_script_groupcalls.cpp": {
       "active": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
@@ -640,7 +652,10 @@
       "text": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "turned off after failing 5 times in a row": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "waiting for approval of %1": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
-      "warning": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+      "warning": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "tdata/": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "tele_app_scripts": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "rich": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     },
     "tele/scripting/tele_script_icons.cpp": {
       "' isn't a tele icon name, one emoji, an <svg> or an image file": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
@@ -769,7 +784,19 @@
       "whenOnline": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "winHello": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "zoomIn": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
-      "zoomOut": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+      "zoomOut": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "storyPost": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "storiesArchived": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "storiesPosted": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "chatsAdd": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "keysLegend": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "chatsRemoveAttention": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "newsRemoveAttention": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "tableSubmenuDelete": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "systemPwd": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "app scripts can't use custom emoji icons": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      ": icon '": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "' isn't a tele icon name, one emoji, an <svg> or an image file, showing the experimental icon": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     },
     "tele/scripting/tele_script_inline.cpp": {
       "article": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
@@ -955,7 +982,17 @@
       "waitingUserConfirmation": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "widget menu item": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "widget row": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
-      "widgets.observe": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+      "widgets.observe": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "the account logged out": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "tg.account": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "accounts.onChange": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "tg.account is for app scripts": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "scope is 'account' or 'app'": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "write scope: 'app' as a string in defineScript({ ... })": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "scope isn't 'app' any more, reload the script": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "requires is { tele: <release number> }": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      ".download": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "tg.ui.openSettings: no account is logged in": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     },
     "tele/scripting/tele_script_intl.cpp": {
       "UTC": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
@@ -984,7 +1021,9 @@
       "info": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "internal:revoke": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "problems": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
-      "warnings": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+      "warnings": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "Scripts (*.ts *.js *.zip)": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "https://example.com/script.zip": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     },
     "tele/scripting/tele_script_mediaviewer.cpp": {
       "document": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
@@ -1047,7 +1086,12 @@
       "permission '%1': %2 is not %3": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "permission '%1': '%2' is not a host": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "unknown grant '%1' is ignored": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
-      "unknown permission '%1'": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+      "unknown permission '%1'": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "/.config": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "/.local/share": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "/Library": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "/.ssh": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "/.gnupg": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     },
     "tele/scripting/tele_script_sound.cpp": {
       "tg.app.playSound: no audio output device": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
@@ -1063,7 +1107,9 @@
       "tg.notifications.setSound: the upload failed": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     },
     "tele/scripting/tele_script_storage.cpp": {
-      "tele_script_storage": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+      "tele_script_storage": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "tdata/": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "tele_app_script_storage": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     },
     "tele/scripting/tele_script_stories.cpp": {
       "contacts": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
@@ -1079,7 +1125,11 @@
       "tg.stories.post: the media is over 10 MB": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "tg.stories.registerStoryAction": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "the upload failed": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
-      "timed out": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+      "timed out": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "tg.stories.post: the photo is over 10 MB": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "story.mp4": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "video/mp4": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "this isn't a video tele can read": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     },
     "tele/scripting/tele_script_teledata.cpp": {
       "%1 is an array of chats in tele's cache": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
@@ -1197,7 +1247,10 @@
       "can't read ": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "loading": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "the worker runtime is missing": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
-      "the worker scope": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+      "the worker scope": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "fetch: the script was stopped": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "fetch: the body was already read or cancelled": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "fetch": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     },
     "tele/secret/secret_manager.cpp": {
       "/tele_secret": "URL route identifier",
@@ -1624,7 +1677,23 @@
       "undo,redo,|,cut,copy,paste,delete,|,select_all,|,formatting": "Serialized menu layout: action IDs and separators; visible group captions translated in embedded-ui.json",
       "undo,redo,|,cut,copy,paste,delete,|,select_all,|,formatting,|,translate,link_preview": "Serialized menu layout: action IDs and separators; visible group captions translated in embedded-ui.json",
       "undo,redo,|,cut,copy,paste,delete,|,select_all,|,formatting,|,translate,|,link_preview": "Serialized menu layout: action IDs and separators; visible group captions translated in embedded-ui.json",
-      "view_as_topics,manage,story_archive,support_info,boost,create_poll,create_todo,theme,background,download_folder,no_forwards,discussion,direct_messages,export,deleted,translate,report,remove_mine,clear_history,delete_chat,leave,kept_delete_chat,close_topic,delete_topic,kept_delete_topic,view_as_tl,mtp_inspector": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+      "view_as_topics,manage,story_archive,support_info,boost,create_poll,create_todo,theme,background,download_folder,no_forwards,discussion,direct_messages,export,deleted,translate,report,remove_mine,clear_history,delete_chat,leave,kept_delete_chat,close_topic,delete_topic,kept_delete_topic,view_as_tl,mtp_inspector": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "my_profile": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "new_group": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "new_channel": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "contacts": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "calls": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "saved": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "news": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "settings": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "night_mode": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "notifications": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "streamer": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "gift_studio": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "archive,|,my_profile,bots,|,new_group,new_channel,contacts,calls,saved,money,news,settings,night_mode,|,notifications,ghost,streamer,gift_studio,|,scripts": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "archive,|,my_profile,|,contacts,saved,|,settings,night_mode": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "show_hide,notifications,scripts,quit,accounts": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "show_hide,quit": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     },
     "tele/tele_message_menu.cpp": {
       "toast/copy": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
@@ -1699,7 +1768,9 @@
       "toggle": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "uk": "ISO language code identifier",
       "newline": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
-      "space": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+      "space": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "rounded": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "square": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     },
     "tele/tele_settings_io_box.cpp": {
       "setting": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
@@ -1862,6 +1933,101 @@
       "squircle-glass": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "v1": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
       "v2": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+    },
+    "tele/scripting/tele_script_ai.cpp": {
+      "tg.ai.registerProvider": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+    },
+    "tele/scripting/tele_script_money.cpp": {
+      "Money is off": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "Money is locked": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "tg.money.onIncoming": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+    },
+    "tele/scripting/tele_script_navigation.cpp": {
+      "tele is locked": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "tg.ui.openSettings: Money is off": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "Money is locked": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "this account has no window": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+    },
+    "tele/scripting/tele_script_package.cpp": {
+      "prn": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "aux": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "nul": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "conin$": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "conout$": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "index.ts": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "index.js": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      ".tele-package-": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      ".%1.old-%2": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "yyyyMMdd-HHmmss": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+    },
+    "tele/scripting/tele_script_scope.cpp": {
+      "en": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "app scripts use tg.account(id) for this": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+    },
+    "tele/scripting/tele_script_web.cpp": {
+      "fetch: the body was already read or cancelled": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "fetch: aborted": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "fetch: the redirect to %1 is not http or https": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "fetch: the redirect from https to %1 is refused": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "fetch: the redirect to %1 needs the grant fetch(%2)": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "fetch(%1)": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "fetch: %1 redirects too many times": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "fetch: %1 redirects, and redirect is 'error'": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "fetch: the response is over %1 bytes": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "fetch: no data for %1 ms": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "fetch failed: ": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "fetch: the request is gone": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "%1 needs the grant '%2'": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "fetch: the script was stopped": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+    },
+    "tele/tele_gift_studio_menu.cpp": {
+      "notifications": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "streamer": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "gift_studio": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+    },
+    "tele/tele_help_links.cpp": {
+      "https://t.me/teleAppSupportBot": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "https://t.me/teleAppUpdates": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+    },
+    "tele/tele_menu_layout.cpp": {
+      "t": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "s": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "i": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "u": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "b": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "c": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+    },
+    "tele/tele_repo.cpp": {
+      "https://github.com/nitreojs/tele/": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "https://github.com/gettele/desktop/": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+    },
+    "tele/tele_side_menu.cpp": {
+      "information": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "notifications": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "folders": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "advanced": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "calls": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "sessions": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "blocked": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "shortcuts": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "business": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "link.": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "https://t.me/": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "https://": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+    },
+    "tele/tele_side_menu_boxes.cpp": {
+      "X": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
+    },
+    "window/window_main_menu.cpp": {
+      "my_profile": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "new_group": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "new_channel": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "contacts": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "calls": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "saved": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "news": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "settings": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling",
+      "night_mode": "Reviewed protocol/storage key, path, MIME/codec identifier or API/date format; must retain its original spelling"
     }
   }
 }

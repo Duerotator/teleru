@@ -94,26 +94,39 @@ def plan_overlay(tdesktop, repository="Duerotator/teleru", key_path=None):
     if not re.fullmatch(r"[\w.-]+/[\w.-]+", repository) or repository == "nitreojs/tele":
         raise ValueError("Invalid teleru update repository")
     source = Path(tdesktop) / "Telegram/SourceFiles"
+    repo_file = source / "tele/tele_repo.cpp"
+    repo_text = repo_file.read_text(encoding="utf-8").replace("\r\n", "\n")
+    old_repos = 'u"https://github.com/nitreojs/tele/"_q,\n\t\t\tu"https://github.com/gettele/desktop/"_q'
+    if repo_text.count(old_repos) != 1:
+        raise ValueError("Upstream tele_repo.cpp changed; review repository check")
+    updated_repo = repo_text.replace(old_repos, f'u"https://github.com/{repository}/"_q')
+    if "nitreojs/tele" in updated_repo or "gettele/desktop" in updated_repo:
+        raise ValueError("Unexpected upstream repository left in tele_repo.cpp")
     updater = source / "tele/tele_updater.cpp"
     text = updater.read_text(encoding="utf-8")
     guard = "if (!Core::Updates::VerifySignature(key, feed, signature, &error)) {"
     if text.count(guard) != 1:
         raise ValueError("Upstream signature verification changed; refusing an unsigned updater")
+    if 'IsRepoUrl(release.url, u"releases/download/")' not in text:
+        raise ValueError("Upstream updater download URL verification changed")
     text = replace_constant(text, "kFeedUrlPrefix", f"https://github.com/{repository}/releases/latest/download/teleru-update-")
-    text = replace_constant(text, "kDownloadPrefix", f"https://github.com/{repository}/releases/download/")
     key = public_bytes(key_path) if key_path else public_bytes()
     text = replace_constant(text, "kPublicKeyHex", key.hex())
-    changes = {updater: text}
+    changes = {repo_file: updated_repo, updater: text}
     changelog = source / "tele/tele_changelog.cpp"
-    changes[changelog] = replace_constant(changelog.read_text(encoding="utf-8"), "kReleasesPrefix", f"https://github.com/{repository}/releases/")
+    changelog_text = changelog.read_text(encoding="utf-8")
+    if 'IsRepoUrl(result.url, u"releases/")' not in changelog_text:
+        raise ValueError("Upstream changelog URL verification changed")
+    changes[changelog] = replace_constant(changelog_text, "kReleasesPrefix", f"https://github.com/{repository}/releases/")
     changes[changelog] = replace_constant(changes[changelog], 'kReleasesUrl', f'https://github.com/{repository}/releases')
     history = source / 'tele/tele_changelog_history.cpp'
     content = history.read_text(encoding='utf-8')
+    if 'IsRepoUrl(result.url)' not in content or 'IsRepoUrl(result.url, u"releases/")' not in content:
+        raise ValueError("Upstream changelog history URL verification changed")
     for name, value in {
         'kListUrl': f'https://api.github.com/repos/{repository}/releases?per_page=30',
         'kDownloadPrefix': f'https://github.com/{repository}/releases/download/',
         'kReleasesPrefix': f'https://github.com/{repository}/releases/',
-        'kRepoPrefix': f'https://github.com/{repository}/',
     }.items():
         content = replace_constant(content, name, value)
     if content.count('tdata/tele_changelogs.json') != 1:

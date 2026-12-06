@@ -863,7 +863,23 @@
       "minutes": "минуты",
       "open sans": "open sans",
       "letters": "буквы",
-      "posts": "посты"
+      "posts": "посты",
+      "main menu": "главное меню",
+      "hamburger": "гамбургер",
+      "system tray": "системный трей",
+      "radius": "радиус",
+      "frame": "рамка",
+      "Avatars": "Аватары",
+      "Circle": "Круг",
+      "Rounded square": "Скруглённый квадрат",
+      "Square": "Квадрат",
+      "profile photo": "фото профиля",
+      "corners": "углы",
+      "Ads": "Реклама",
+      "news": "новости",
+      "Statistics": "Статистика",
+      "analytics": "аналитика",
+      "views": "просмотры"
     },
     "tele/tele_gift_studio.cpp": {
       "text": "Текст"
