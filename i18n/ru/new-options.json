@@ -700,8 +700,8 @@
     },
     "kOptionShowHiddenChars": {
       "desc": {
-        "source": "Only when a whole bio, address, intro, profile name or message is made of them.",
-        "translation": "Только если всё описание, адрес, приветствие, имя профиля или сообщение состоит из таких символов."
+        "source": "Ordinary spaces, line breaks and tabs stay as they are.",
+        "translation": "Обычные пробелы, переносы строк и табуляции остаются без изменений."
       },
       "name": {
         "source": "Show hidden characters",
@@ -868,6 +868,218 @@
       "name": {
         "source": "Wrap selected text",
         "translation": "Обрамлять выделенный текст"
+      }
+    },
+    "kOptionCalendarFirstMessage": {
+      "name": {
+        "source": "Go to the first message from the calendar",
+        "translation": "Переход к первому сообщению из календаря"
+      }
+    },
+    "kOptionReturnAfterJumps": {
+      "name": {
+        "source": "Return after jumps",
+        "translation": "Возврат после переходов"
+      },
+      "desc": {
+        "source": "The down button also returns after the pinned bar, search results and the calendar.",
+        "translation": "Кнопка «вниз» возвращает обратно и после перехода к закреплённому сообщению, результатам поиска или дате в календаре."
+      }
+    },
+    "kOptionMutualContactMark": {
+      "name": {
+        "source": "Show mutual contacts in profiles",
+        "translation": "Показывать взаимные контакты в профилях"
+      }
+    },
+    "kOptionTranslitGlobalSearch": {
+      "name": {
+        "source": "Global search in Latin too",
+        "translation": "Глобальный поиск также на латинице"
+      },
+      "desc": {
+        "source": "Cyrillic queries also look up their Latin spelling on Telegram's servers.",
+        "translation": "Запросы кириллицей дополнительно ищутся на серверах Telegram в латинском написании."
+      }
+    },
+    "kOptionSnow": {
+      "name": {
+        "source": "Snow",
+        "translation": "Снег в чатах"
+      }
+    },
+    "kOptionRichMessageLength": {
+      "name": {
+        "source": "Rich message length",
+        "translation": "Длина расширенных сообщений"
+      }
+    },
+    "kOptionTonSitesInBrowser": {
+      "name": {
+        "source": "Open .ton sites via ton.run",
+        "translation": "Открывать сайты .ton через ton.run"
+      },
+      "desc": {
+        "source": "In your browser instead of Telegram's.",
+        "translation": "В вашем браузере вместо встроенного в Telegram."
+      }
+    },
+    "kOptionTonAddressExplorer": {
+      "name": {
+        "source": "Open wallet addresses in",
+        "translation": "Открывать адреса кошельков в"
+      },
+      "desc": {
+        "source": "gram.org can't open .ton names, so they open in Tonviewer.",
+        "translation": "gram.org не открывает имена .ton, поэтому они открываются в Tonviewer."
+      }
+    },
+    "kOptionRichShowMore": {
+      "name": {
+        "source": "Show more opens",
+        "translation": "Кнопка «Показать полностью» открывает"
+      }
+    },
+    "kOptionSettingsLinkPreviews": {
+      "name": {
+        "source": "Settings link previews",
+        "translation": "Предпросмотр ссылок на настройки"
+      },
+      "desc": {
+        "source": "A link to a setting shows it in a card instead of opening Settings.",
+        "translation": "Ссылка на настройку показывает её карточку вместо перехода в «Настройки»."
+      }
+    },
+    "kOptionChatListPlaceholder": {
+      "name": {
+        "source": "Chat list at startup",
+        "translation": "Список чатов при запуске"
+      }
+    },
+    "kOptionFoldersPlaceholder": {
+      "name": {
+        "source": "Folders sidebar at startup",
+        "translation": "Панель папок при запуске"
+      }
+    },
+    "kOptionPackPlaceholders": {
+      "name": {
+        "source": "Sticker and emoji packs",
+        "translation": "Наборы стикеров и эмодзи"
+      }
+    },
+    "kOptionLinkPreviewShine": {
+      "name": {
+        "source": "Link preview shine",
+        "translation": "Мерцание предпросмотра ссылок"
+      }
+    },
+    "kOptionPeopleListPlaceholders": {
+      "name": {
+        "source": "People lists",
+        "translation": "Списки пользователей"
+      }
+    },
+    "kOptionLoadingPlaceholders": {
+      "name": {
+        "source": "Search, AI and translation",
+        "translation": "Поиск, ИИ и перевод"
+      }
+    },
+    "kOptionStickerZip": {
+      "name": {
+        "source": "Sticker downloads",
+        "translation": "Скачивание стикеров"
+      },
+      "desc": {
+        "source": "Download sticker and emoji sets as ZIP and save single stickers from their menu.",
+        "translation": "Скачивать наборы стикеров и эмодзи в ZIP и сохранять отдельные стикеры из их меню."
+      }
+    },
+    "kOptionStickerZipSettings": {
+      "name": {
+        "source": "Sticker ZIP settings",
+        "translation": "Настройки ZIP со стикерами"
+      }
+    },
+    "kOptionFileNameTemplate": {
+      "name": {
+        "source": "File name template",
+        "translation": "Шаблон имени файла"
+      },
+      "desc": {
+        "source": "Names and sorts downloaded files, empty keeps Telegram's names.",
+        "translation": "Переименовывает и сортирует скачанные файлы; если пусто — используются имена Telegram."
+      }
+    },
+    "kOptionShortMediaPosition": {
+      "name": {
+        "source": "Remember where shorter media stopped",
+        "translation": "Запоминать позицию в коротких медиа"
+      },
+      "desc": {
+        "source": "Videos, music and voice messages over 10 seconds resume where you left off.",
+        "translation": "Видео, музыка и голосовые сообщения длиннее 10 секунд продолжаются с места остановки."
+      }
+    },
+    "kOptionEditTime": {
+      "name": {
+        "source": "Show the edit time on edited messages",
+        "translation": "Показывать время изменения у сообщений"
+      }
+    },
+    "kOptionHideStakingOffer": {
+      "name": {
+        "source": "Hide the staking offer",
+        "translation": "Скрыть предложение стейкинга"
+      },
+      "desc": {
+        "source": "The Earn per year card in Money, while you have nothing staked.",
+        "translation": "Карточку доходности в разделе «Деньги», пока у вас нет средств в стейкинге."
+      }
+    },
+    "kOptionForwardOriginalDate": {
+      "name": {
+        "source": "Show when forwarded posts were first sent",
+        "translation": "Показывать исходную дату пересланных сообщений"
+      }
+    },
+    "kOptionSideMenuRightClick": {
+      "name": {
+        "source": "Edit side menu items with right-click",
+        "translation": "Редактировать пункты бокового меню по ПКМ"
+      }
+    },
+    "kOptionDownloadsMaxAge": {
+      "name": {
+        "source": "Delete old downloads",
+        "translation": "Удалять старые загрузки"
+      }
+    },
+    "kOptionDownloadsMaxSize": {
+      "name": {
+        "source": "Downloads size limit",
+        "translation": "Лимит размера загрузок"
+      },
+      "desc": {
+        "source": "Only unchanged files tele downloaded there by itself while a limit was on are deleted, oldest first and permanently.",
+        "translation": "Удаляются только неизменённые файлы, скачанные самим tele при включённом лимите — начиная со старых и безвозвратно."
+      }
+    },
+    "kOptionSaveSelected": {
+      "name": {
+        "source": "Save selected media",
+        "translation": "Сохранять выбранные медиа"
+      },
+      "desc": {
+        "source": "A Save button in the selection bar puts the files in a folder or one ZIP.",
+        "translation": "Кнопка «Сохранить» на панели выделения складывает файлы в папку или один ZIP."
+      }
+    },
+    "kOptionSaveSelectedFolder": {
+      "name": {
+        "source": "Save selected media folder",
+        "translation": "Папка для выбранных медиа"
       }
     }
   }
