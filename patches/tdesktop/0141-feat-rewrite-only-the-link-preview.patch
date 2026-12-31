@@ -14,10 +14,10 @@ Subject: [PATCH] feat: rewrite only the link preview
  7 files changed, 115 insertions(+), 22 deletions(-)
 
 diff --git a/Telegram/SourceFiles/settings/settings_tele.cpp b/Telegram/SourceFiles/settings/settings_tele.cpp
-index f966b645ac9a09add8071aff324b0fd6083df95f..ae3e20a270c1d1e1546e9fda708d5535d7309a69 100644
+index 7044eb6133d02cfecbd5a1ca8a594578cc7303e7..3b7660ac6c46652f7571721a4fa4d9ff23f2d0f9 100644
 --- a/Telegram/SourceFiles/settings/settings_tele.cpp
 +++ b/Telegram/SourceFiles/settings/settings_tele.cpp
-@@ -1603,6 +1603,11 @@ void AddLinkRewrites(SectionBuilder &builder) {
+@@ -1609,6 +1609,11 @@ void AddLinkRewrites(SectionBuilder &builder) {
  		SetupLink(button, option.id());
  	}
  	AddAbout(builder, option.id(), description);
@@ -279,10 +279,10 @@ index 6f96117b15c9922f3b0071ebcf32ff7353f17668..2cffba746d316ea726a7b9a2684bb5a9
  [[nodiscard]] rpl::producer<QString> LocalNamesValue();
  [[nodiscard]] QString AppIcon();
 diff --git a/Telegram/SourceFiles/tele/tele_settings_io.cpp b/Telegram/SourceFiles/tele/tele_settings_io.cpp
-index 9e06e370c295c4dac4d7b244f1f9f1f03e11f152..847ecc03091cf95c9f89c4de3640429057b7303b 100644
+index a9fa936e4ff89ae66ac6950cbeb2eacd0b79c37f..c1e400d68bfd66362a361edd98597444073bcd1f 100644
 --- a/Telegram/SourceFiles/tele/tele_settings_io.cpp
 +++ b/Telegram/SourceFiles/tele/tele_settings_io.cpp
-@@ -111,6 +111,7 @@ struct Spec {
+@@ -115,6 +115,7 @@ struct Spec {
  		Toggle(kOptionNoLinkWarning),
  		Toggle(kOptionCleanOpenedLinks),
  		Toggle(kOptionCleanSentLinks),

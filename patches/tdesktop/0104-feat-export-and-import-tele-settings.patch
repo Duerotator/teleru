@@ -20,23 +20,23 @@ Subject: [PATCH] feat: export and import tele settings
  Telegram/SourceFiles/tele/tele_local_names.h  |   1 +
  Telegram/SourceFiles/tele/tele_menu_order.cpp |  17 +
  Telegram/SourceFiles/tele/tele_menu_order.h   |   2 +
- .../SourceFiles/tele/tele_settings_io.cpp     | 896 ++++++++++++++++++
+ .../SourceFiles/tele/tele_settings_io.cpp     | 900 ++++++++++++++++++
  Telegram/SourceFiles/tele/tele_settings_io.h  |  58 ++
  .../SourceFiles/tele/tele_settings_io_box.cpp | 383 ++++++++
  .../SourceFiles/tele/tele_settings_io_box.h   |  12 +
  .../tele/tele_username_aliases.cpp            |   7 +
  .../SourceFiles/tele/tele_username_aliases.h  |   1 +
- 22 files changed, 1514 insertions(+), 36 deletions(-)
+ 22 files changed, 1518 insertions(+), 36 deletions(-)
  create mode 100644 Telegram/SourceFiles/tele/tele_settings_io.cpp
  create mode 100644 Telegram/SourceFiles/tele/tele_settings_io.h
  create mode 100644 Telegram/SourceFiles/tele/tele_settings_io_box.cpp
  create mode 100644 Telegram/SourceFiles/tele/tele_settings_io_box.h
 
 diff --git a/Telegram/CMakeLists.txt b/Telegram/CMakeLists.txt
-index da85c7d7b80c2ac6e3b745db32f1cb45680c154d..f410f8667fbcaaacf511f670b8b043be614b0074 100644
+index fb9ddadc9a6d3657a2920914d639b0a9065087f6..3a5c530ebebd693baa0df07d1306e0c477ef0486 100644
 --- a/Telegram/CMakeLists.txt
 +++ b/Telegram/CMakeLists.txt
-@@ -3096,6 +3096,10 @@ PRIVATE
+@@ -3268,6 +3268,10 @@ PRIVATE
      tele/tele_send_files.h
      tele/tele_send_order.cpp
      tele/tele_send_order.h
@@ -48,7 +48,7 @@ index da85c7d7b80c2ac6e3b745db32f1cb45680c154d..f410f8667fbcaaacf511f670b8b043be
      tele/tele_shortcuts.h
      tele/tele_shot.cpp
 diff --git a/Telegram/SourceFiles/settings/settings_tele.cpp b/Telegram/SourceFiles/settings/settings_tele.cpp
-index 8fc79f81e2518a1570593b9890389363be8e5389..3e4f50b6a3793df8eb09a607d716df0289a2e970 100644
+index 41255a84404ef0da9ca777d4a94f0d1484960e90..7f4d979e7b60ed4663ce6fead7cb911b85384a53 100644
 --- a/Telegram/SourceFiles/settings/settings_tele.cpp
 +++ b/Telegram/SourceFiles/settings/settings_tele.cpp
 @@ -40,6 +40,7 @@
@@ -59,7 +59,7 @@ index 8fc79f81e2518a1570593b9890389363be8e5389..3e4f50b6a3793df8eb09a607d716df02
  #include "tele/tele_title_box.h"
  #include "tele/tele_updater.h"
  #include "tele/tele_username_aliases.h"
-@@ -1906,6 +1907,40 @@ void FillDebug(SectionBuilder &builder) {
+@@ -1912,6 +1913,40 @@ void FillDebug(SectionBuilder &builder) {
  	builder.addSkip();
  }
  
@@ -100,7 +100,7 @@ index 8fc79f81e2518a1570593b9890389363be8e5389..3e4f50b6a3793df8eb09a607d716df02
  void FillRoot(SectionBuilder &builder) {
  	builder.addSkip();
  	for (const auto &category : Categories()) {
-@@ -1924,6 +1959,9 @@ void FillRoot(SectionBuilder &builder) {
+@@ -1930,6 +1965,9 @@ void FillRoot(SectionBuilder &builder) {
  	AddServer(builder);
  	AddOptionToggle(builder, ::Tele::kOptionServerUsernames);
  	AddGroupDivider(builder);
@@ -110,7 +110,7 @@ index 8fc79f81e2518a1570593b9890389363be8e5389..3e4f50b6a3793df8eb09a607d716df02
  	AddGroupTitle(builder, u"Updates"_q);
  	AddUpdates(builder);
  }
-@@ -2222,6 +2260,7 @@ std::vector<std::pair<QString, Type>> TeleSettingsPaths() {
+@@ -2228,6 +2266,7 @@ std::vector<std::pair<QString, Type>> TeleSettingsPaths() {
  		result.emplace_back(u"tele/"_q + category.path, category.id);
  	}
  	result.emplace_back(u"tele/server"_q, TeleSection::Id());
@@ -442,10 +442,10 @@ index 73378356c54d3ccf237cfade13bd6f594e8baaf1..a2f3d4a35844c98302c3d28c8c5156a7
  } // namespace Tele
 diff --git a/Telegram/SourceFiles/tele/tele_settings_io.cpp b/Telegram/SourceFiles/tele/tele_settings_io.cpp
 new file mode 100644
-index 0000000000000000000000000000000000000000..a09a5df4bb0bb6f601b5cfa1010d15159b932309
+index 0000000000000000000000000000000000000000..d61bcdb5f8595c9cc9ed40b7ebdb346876c45fac
 --- /dev/null
 +++ b/Telegram/SourceFiles/tele/tele_settings_io.cpp
-@@ -0,0 +1,896 @@
+@@ -0,0 +1,900 @@
 +#include "tele/tele_settings_io.h"
 +
 +#include "base/options.h"
@@ -477,6 +477,10 @@ index 0000000000000000000000000000000000000000..a09a5df4bb0bb6f601b5cfa1010d1515
 +constexpr auto kFormat = "tele-settings";
 +constexpr auto kVersion = 1;
 +constexpr auto kMaxSize = 64 * 1024 * 1024;
++constexpr auto kTelegramFlagPrefs = std::array{
++	"plain_mode"_cs,
++	Core::kTranslateButtonChosenKey,
++};
 +
 +enum class Kind : uchar {
 +	Toggle,

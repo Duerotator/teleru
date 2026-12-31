@@ -1081,6 +1081,56 @@
         "source": "Save selected media folder",
         "translation": "Папка для выбранных медиа"
       }
+    },
+    "kOptionNoUndo": {
+      "name": {
+        "source": "Turn off undo",
+        "translation": "Отключить отмену действий"
+      },
+      "desc": {
+        "source": "Deleting, archiving and similar actions happen right away.",
+        "translation": "Удаление, архивация и подобные действия выполняются сразу, без панели отмены."
+      }
+    },
+    "kOptionCopiedMessagesTemplate": {
+      "name": {
+        "source": "Copied messages",
+        "translation": "Копируемые сообщения"
+      },
+      "desc": {
+        "source": "Applies when you copy two or more messages.",
+        "translation": "Применяется при копировании двух и более сообщений."
+      }
+    },
+    "kOptionCopyTlLink": {
+      "name": {
+        "source": "Copy link to TL embed",
+        "translation": "Копировать ссылку на TL embed"
+      },
+      "desc": {
+        "source": "The link itself holds the object's data.",
+        "translation": "Данные объекта хранятся прямо в самой ссылке."
+      }
+    },
+    "kOptionVideoEditorSound": {
+      "name": {
+        "source": "Sound in the video editor",
+        "translation": "Звук в видеоредакторе"
+      },
+      "desc": {
+        "source": "Only for the preview, the sent video doesn't change.",
+        "translation": "Только для предпросмотра — отправляемое видео не меняется."
+      }
+    },
+    "kOptionInstantNotifications": {
+      "name": {
+        "source": "Show notifications right away",
+        "translation": "Показывать уведомления сразу"
+      },
+      "desc": {
+        "source": "Telegram waits up to 30 seconds when you're online on another device.",
+        "translation": "Telegram ждёт до 30 секунд, когда вы онлайн на другом устройстве."
+      }
     }
   }
 }

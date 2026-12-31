@@ -16,10 +16,10 @@ Subject: [PATCH] feat: hide the mentions and reactions buttons
  create mode 100644 Telegram/SourceFiles/tele/tele_corner_buttons.h
 
 diff --git a/Telegram/CMakeLists.txt b/Telegram/CMakeLists.txt
-index 7f6e89d377423d62174f91469358f77c694ece20..3111fad8641b8c119d6456b0c08a1209b6be93f9 100644
+index 6410ad4cc7eb58652c82466209033c58373cc582..fa9087cafd190b8f2f52714a3df69eb94f5383a8 100644
 --- a/Telegram/CMakeLists.txt
 +++ b/Telegram/CMakeLists.txt
-@@ -2994,6 +2994,8 @@ PRIVATE
+@@ -3166,6 +3166,8 @@ PRIVATE
      tele/tele_changelog.h
      tele/tele_chat_backgrounds.cpp
      tele/tele_chat_backgrounds.h
@@ -29,7 +29,7 @@ index 7f6e89d377423d62174f91469358f77c694ece20..3111fad8641b8c119d6456b0c08a1209
      tele/tele_crash.h
      tele/tele_deleted.cpp
 diff --git a/Telegram/SourceFiles/history/view/history_view_corner_buttons.cpp b/Telegram/SourceFiles/history/view/history_view_corner_buttons.cpp
-index 82315830b3be59ddf467bcc0b1b6551192f1459d..1e50b6529d0ef79f7872a1246b6b1d61bd52b135 100644
+index b747f3ca2dbd5e0eb454862c0907343b887d19a2..a8b73a8dc3951b1b6c7799061faf3fc1a3edc270 100644
 --- a/Telegram/SourceFiles/history/view/history_view_corner_buttons.cpp
 +++ b/Telegram/SourceFiles/history/view/history_view_corner_buttons.cpp
 @@ -28,6 +28,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -40,7 +40,7 @@ index 82315830b3be59ddf467bcc0b1b6551192f1459d..1e50b6529d0ef79f7872a1246b6b1d61
  
  #include "styles/style_chat_helpers.h"
  #include "styles/style_widgets.h"
-@@ -276,6 +277,10 @@ CornerButtons::CornerButtons(
+@@ -282,6 +283,10 @@ CornerButtons::CornerButtons(
  	SendMenu::SetupUnreadPollVotesMenu(_pollVotes.widget.data(), [=] {
  		return _delegate->cornerButtonsThread();
  	});
@@ -51,7 +51,7 @@ index 82315830b3be59ddf467bcc0b1b6551192f1459d..1e50b6529d0ef79f7872a1246b6b1d61
  }
  
  void CornerButtons::updateAccessibleDescription(CornerButton &button) {
-@@ -474,7 +479,9 @@ void CornerButtons::updateUnreadThingsVisibility() {
+@@ -480,7 +485,9 @@ void CornerButtons::updateUnreadThingsVisibility() {
  	const auto updateWithCount = [&](Type type, int count) {
  		updateVisibility(
  			type,
@@ -63,10 +63,10 @@ index 82315830b3be59ddf467bcc0b1b6551192f1459d..1e50b6529d0ef79f7872a1246b6b1d61
  	if (_delegate->cornerButtonsHas(Type::Mentions)
  		&& unreadThings.trackMentions(thread)) {
 diff --git a/Telegram/SourceFiles/settings/settings_tele.cpp b/Telegram/SourceFiles/settings/settings_tele.cpp
-index 6f1254df1b8665544f208719b49d1bc978f43ef2..8d4f41fb66e3cbb31a0bb868f156211065296335 100644
+index 01ab3fcfc4231b640e25c520a472f0cfaf8b9816..4c39fb6574031431fb19f92c911a5c1cee6dbecb 100644
 --- a/Telegram/SourceFiles/settings/settings_tele.cpp
 +++ b/Telegram/SourceFiles/settings/settings_tele.cpp
-@@ -1346,6 +1346,8 @@ void FillInterface(SectionBuilder &builder) {
+@@ -1352,6 +1352,8 @@ void FillInterface(SectionBuilder &builder) {
  	AddGroupTitle(builder, u"Chats and profiles"_q);
  	AddOptionToggle(builder, ::Tele::kOptionBubbleBadges);
  	AddOptionToggle(builder, ::Tele::kOptionStaticUserpicsChats);

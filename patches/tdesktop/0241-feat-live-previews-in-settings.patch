@@ -19,10 +19,10 @@ Subject: [PATCH] feat: live previews in settings
  create mode 100644 Telegram/SourceFiles/tele/tele_profile_preview.h
 
 diff --git a/Telegram/CMakeLists.txt b/Telegram/CMakeLists.txt
-index 6eca9948e0e1255c6d4b7874010fc1d0e2cc6464..31c62de9366d2f88d9ef3977d5ac56de12276ab8 100644
+index 5f73f2adf1a69d5e0db3582ffd77224ad40d41ba..585b3ddcfbb2d52941d6f184238a067b26a36b52 100644
 --- a/Telegram/CMakeLists.txt
 +++ b/Telegram/CMakeLists.txt
-@@ -3135,6 +3135,8 @@ PRIVATE
+@@ -3307,6 +3307,8 @@ PRIVATE
      tele/tele_gifts.h
      tele/tele_ghost.cpp
      tele/tele_ghost.h
@@ -31,7 +31,7 @@ index 6eca9948e0e1255c6d4b7874010fc1d0e2cc6464..31c62de9366d2f88d9ef3977d5ac56de
      tele/tele_ghost_pending.cpp
      tele/tele_ghost_pending.h
      tele/tele_hidden_words.cpp
-@@ -3231,6 +3233,8 @@ PRIVATE
+@@ -3403,6 +3405,8 @@ PRIVATE
      tele/tele_phones.h
      tele/tele_pin_sets.cpp
      tele/tele_pin_sets.h
@@ -41,7 +41,7 @@ index 6eca9948e0e1255c6d4b7874010fc1d0e2cc6464..31c62de9366d2f88d9ef3977d5ac56de
      tele/tele_protected.h
      tele/tele_punctual_scheduled.cpp
 diff --git a/Telegram/SourceFiles/settings/settings_tele.cpp b/Telegram/SourceFiles/settings/settings_tele.cpp
-index 0cc4602994a5752d99f855f4a0715b4e8cfa2edc..1a146f5fdee2d1d414087b4682663831902961b9 100644
+index 8548c0dbf9015eaffc4be7d1e5683e4d7af133ee..076c3226a8c34784b64129f2a987095e826992a5 100644
 --- a/Telegram/SourceFiles/settings/settings_tele.cpp
 +++ b/Telegram/SourceFiles/settings/settings_tele.cpp
 @@ -31,6 +31,7 @@
@@ -68,7 +68,7 @@ index 0cc4602994a5752d99f855f4a0715b4e8cfa2edc..1a146f5fdee2d1d414087b4682663831
  #include "styles/style_edit_peer_members.h"
  #include "styles/style_info.h"
  #include "styles/style_menu_icons.h"
-@@ -1825,6 +1828,20 @@ void ShowGhostChatsBox(
+@@ -1831,6 +1834,20 @@ void ShowGhostChatsBox(
  		});
  }
  
@@ -89,7 +89,7 @@ index 0cc4602994a5752d99f855f4a0715b4e8cfa2edc..1a146f5fdee2d1d414087b4682663831
  void AddGhostChats(SectionBuilder &builder) {
  	const auto &option = base::options::lookup<QString>(
  		::Tele::kOptionGhostChats);
-@@ -2436,7 +2453,9 @@ void AddLocalNames(SectionBuilder &builder) {
+@@ -2442,7 +2459,9 @@ void AddLocalNames(SectionBuilder &builder) {
  	AddAbout(builder, option.id(), description);
  }
  
@@ -100,7 +100,7 @@ index 0cc4602994a5752d99f855f4a0715b4e8cfa2edc..1a146f5fdee2d1d414087b4682663831
  	const auto &option = base::options::lookup<QString>(
  		::Tele::kOptionInvisibleNamesPhrase);
  	box->setTitle(rpl::single(::Tele::Lower(option.name())));
-@@ -2445,6 +2464,20 @@ void InvisibleNamesPhraseBox(not_null<Ui::GenericBox*> box) {
+@@ -2451,6 +2470,20 @@ void InvisibleNamesPhraseBox(not_null<Ui::GenericBox*> box) {
  		st::defaultInputField,
  		rpl::single(::Tele::DefaultInvisibleNamesPhrase()),
  		::Tele::InvisibleNamesPhrase()));
@@ -121,7 +121,7 @@ index 0cc4602994a5752d99f855f4a0715b4e8cfa2edc..1a146f5fdee2d1d414087b4682663831
  	const auto save = [=] {
  		const auto phrase = ::Tele::NormalizeInvisibleNamesPhrase(
  			field->getLastText());
-@@ -2493,7 +2526,9 @@ void AddInvisibleNamesPhrase(SectionBuilder &builder) {
+@@ -2499,7 +2532,9 @@ void AddInvisibleNamesPhrase(SectionBuilder &builder) {
  					: phrase;
  			}),
  			.onClick = [=] {
@@ -132,7 +132,7 @@ index 0cc4602994a5752d99f855f4a0715b4e8cfa2edc..1a146f5fdee2d1d414087b4682663831
  			},
  			.keywords = { u"unknown name"_q, u"placeholder"_q },
  		});
-@@ -2503,6 +2538,39 @@ void AddInvisibleNamesPhrase(SectionBuilder &builder) {
+@@ -2509,6 +2544,39 @@ void AddInvisibleNamesPhrase(SectionBuilder &builder) {
  	});
  }
  
@@ -172,7 +172,7 @@ index 0cc4602994a5752d99f855f4a0715b4e8cfa2edc..1a146f5fdee2d1d414087b4682663831
  void AddGiftStudio(SectionBuilder &builder) {
  	const auto id = u"tele-gift-studio"_q;
  	const auto controller = builder.controller();
-@@ -3394,6 +3462,7 @@ void AddLocalPassword(SectionBuilder &builder) {
+@@ -3400,6 +3468,7 @@ void AddLocalPassword(SectionBuilder &builder) {
  void FillPrivacy(SectionBuilder &builder) {
  	AddSkip(builder);
  	AddGroupTitle(builder, u"Ghost mode"_q);
@@ -180,7 +180,7 @@ index 0cc4602994a5752d99f855f4a0715b4e8cfa2edc..1a146f5fdee2d1d414087b4682663831
  	AddOptionToggle(builder, ::Tele::kOptionGhost);
  	AddOptionToggle(
  		builder,
-@@ -3492,9 +3561,27 @@ void FillPrivacy(SectionBuilder &builder) {
+@@ -3498,9 +3567,27 @@ void FillPrivacy(SectionBuilder &builder) {
  	AddSkip(builder);
  }
  
@@ -208,7 +208,7 @@ index 0cc4602994a5752d99f855f4a0715b4e8cfa2edc..1a146f5fdee2d1d414087b4682663831
  	AddOptionToggle(
  		builder,
  		::Info::Profile::kOptionShowPeerIdBelowAbout,
-@@ -3549,11 +3636,13 @@ void FillProfiles(SectionBuilder &builder) {
+@@ -3555,11 +3642,13 @@ void FillProfiles(SectionBuilder &builder) {
  				{ u"no username"_q, u"unknown name"_q },
  				::Tele::kOptionInvisibleNames);
  			AddInvisibleNamesPhrase(builder);
@@ -1020,7 +1020,7 @@ index 0000000000000000000000000000000000000000..67487f26a706a3305700d2ea668958c1
 +
 +} // namespace Tele
 diff --git a/Telegram/SourceFiles/tele/tele_invisible.cpp b/Telegram/SourceFiles/tele/tele_invisible.cpp
-index e68b228710f689cfb519f4cde332c08d789fc8f4..75103e6b8f788b58442e10220e215402d89df700 100644
+index b6fa8359f0d72f758de217e13f79eb9a75a7c5d5..e095b985f30bd71323ba38484f645b6131433f47 100644
 --- a/Telegram/SourceFiles/tele/tele_invisible.cpp
 +++ b/Telegram/SourceFiles/tele/tele_invisible.cpp
 @@ -12,18 +12,27 @@
@@ -1051,7 +1051,7 @@ index e68b228710f689cfb519f4cde332c08d789fc8f4..75103e6b8f788b58442e10220e215402
  
  #include <QtGui/QCursor>
  #include <QtWidgets/QApplication>
-@@ -667,8 +676,12 @@ void Track(not_null<Main::Session*> session) {
+@@ -689,8 +698,12 @@ void Track(not_null<Main::Session*> session) {
  	return name.isEmpty() || IsInvisibleText(name);
  }
  
@@ -1066,7 +1066,7 @@ index e68b228710f689cfb519f4cde332c08d789fc8f4..75103e6b8f788b58442e10220e215402
  	return phrase.isEmpty() ? DefaultInvisibleNamesPhrase() : phrase;
  }
  
-@@ -683,10 +696,8 @@ void Track(not_null<Main::Session*> session) {
+@@ -705,10 +718,8 @@ void Track(not_null<Main::Session*> session) {
  		: peer->username();
  	if (!value.isEmpty()) {
  		return '@' + value;
@@ -1078,7 +1078,7 @@ index e68b228710f689cfb519f4cde332c08d789fc8f4..75103e6b8f788b58442e10220e215402
  }
  
  [[nodiscard]] bool IsShownReplacement(const QString &name) {
-@@ -719,6 +730,35 @@ void Track(not_null<Main::Session*> session) {
+@@ -741,6 +752,35 @@ void Track(not_null<Main::Session*> session) {
  		|| (category == QChar::Mark_Enclosing);
  }
  
@@ -1114,7 +1114,7 @@ index e68b228710f689cfb519f4cde332c08d789fc8f4..75103e6b8f788b58442e10220e215402
  } // namespace
  
  bool IsInvisibleChar(char32_t ch) {
-@@ -828,35 +868,9 @@ QString DefaultInvisibleNamesPhrase() {
+@@ -850,35 +890,9 @@ QString DefaultInvisibleNamesPhrase() {
  }
  
  TextWithEntities InvisibleNameMarked(const QString &name) {
@@ -1153,7 +1153,7 @@ index e68b228710f689cfb519f4cde332c08d789fc8f4..75103e6b8f788b58442e10220e215402
  }
  
  std::unique_ptr<Ui::Text::CustomEmoji> MakeNameObject(
-@@ -1005,4 +1019,115 @@ std::shared_ptr<ClickHandler> HiddenCharLink(const EntityLinkData &data) {
+@@ -1027,4 +1041,115 @@ std::shared_ptr<ClickHandler> HiddenCharLink(const EntityLinkData &data) {
  	return std::make_shared<HiddenCharClickHandler>(*code);
  }
  

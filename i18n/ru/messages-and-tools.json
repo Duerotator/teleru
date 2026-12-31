@@ -608,6 +608,27 @@
     "bug": "ошибка",
     "report": "жалоба",
     "feedback": "отзыв",
-    "question": "вопрос"
+    "question": "вопрос",
+    "Could not connect to running tele.": "Не удалось подключиться к запущенному tele.",
+    "An external program is trying to control tele over the local socket — read open windows and activate them, change the proxy and theme, turn notifications on or off, lock the app, read chat IDs and edit synced chat folders.\n\nEnable local automation? While it is on, anything running under your user account can control the app.": "Внешняя программа пытается управлять tele через локальный сокет — читать открытые окна и переключаться на них, менять прокси и тему, включать и выключать уведомления, блокировать приложение, читать ID чатов и изменять синхронизируемые папки.\n\nВключить локальную автоматизацию? Пока она включена, любая программа, запущенная от вашей учётной записи, сможет управлять приложением.",
+    "Could not start tele!": "Не удалось запустить tele!",
+    "Copying": "Копирование",
+    "New messages": "Новые сообщения",
+    "Post what's new": "Опубликовать «Что нового»",
+    "format": "формат",
+    "template": "шаблон",
+    "release notes": "список изменений",
+    "test": "тест",
+    "Couldn't read the release notes.": "Не удалось прочитать список изменений.",
+    "Detailed": "Подробный",
+    "Short": "Короткий",
+    "Tools": "Инструменты",
+    "For me": "Для меня",
+    "Content": "Содержимое",
+    "Sender": "Отправитель",
+    "Reply": "Ответ",
+    "Click a variable to insert it, right-click it for other forms. [ … ] hides its part when a variable inside is empty, doubled brackets are literal. A line break at the end leaves an empty line between messages.": "Нажмите на переменную, чтобы вставить её, или ПКМ для других форм. [ … ] скрывает часть шаблона, если переменная внутри пуста; двойные скобки выводятся как обычные. Перенос строки в конце оставляет пустую строку между сообщениями.",
+    "Preview volume": "Громкость предпросмотра",
+    "Copy link to TL embed": "Копировать ссылку на TL embed"
   }
 }
